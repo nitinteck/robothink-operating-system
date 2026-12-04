@@ -8,6 +8,13 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 2. [Implementation plan](02-implementation-plan.md) — See how the room can be built and how model and harness combinations can be tested.
 3. [Donna, Chief of Staff and revised architecture](03-donna-chief-of-staff.md) — Separate personal assistance, executive support, communication and operational work.
 
+4. [Google Sheet assignment readback](04-sheet-assignment-readback.md) — Read the 25 assignments as originally entered and the outstanding decisions at that point.
+5. [Final execution assignments and revised executive architecture](05-final-execution-assignments.md) — Read the user's corrections, the updated diagrams and the consolidated current register.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
+
+## Conversation record policy
+
+On 4 December 2026, the user requested: “update on github first. i want you to recoed each turn on github”. Record subsequent substantive RoboThink design turns in order, preserving the user's decisions and the assistant's explanations, with static versions of any visuals. Append new chapters rather than rewriting previous conclusions. Update this reading guide and verify each commit before moving to the next design task. This repository is public: do not include credentials, private customer data or unrelated personal context. This is a working practice for subsequent conversations, not an unattended synchronization service.
