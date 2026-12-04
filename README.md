@@ -2,6 +2,10 @@
 
 This is a reading sequence, not an enterprise specification. It preserves the three selected responses from the original discussion, in their original order. Start with chapter 1. The illustrations are static recreations of the conversation visuals; the pasted Markdown did not contain the original SVGs or interactive controls. The wording in the three chapters is the supplied text, with image links added. Model names and capabilities are historical proposals from the discussion, not a new verification or final assignment. Later conclusions in chapter 3 extend the plan in chapters 1 and 2.
 
+## Current execution constraint
+
+**Do not use ChatGPT Work.** The user's ChatGPT.com assignments refer to ordinary Chat, not Work. Earlier proposals involving Work are historical and superseded by [chapter 09](09-no-chatgpt-work.md).
+
 ## Read in this order
 
 1. [Customer Acquisition Room](01-customer-acquisition-room.md) — Understand the room, the common workboard, the crafts, models and harnesses.
@@ -16,6 +20,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 7. [Can we talk to an existing ChatGPT session through an API?](07-chatgpt-session-api.md) — Distinguish ordinary chats, Workspace Agent conversations and separate API conversation state.
 
 8. [ChatGPT desktop app — Chat, Work and Codex](08-chatgpt-desktop-work-codex.md) — Compare event-triggered Work with direct Codex session control.
+
+9. [Execution rule — Do not use ChatGPT Work](09-no-chatgpt-work.md) — Record the user's explicit exclusion of Work and its implications for harness selection.
 
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
