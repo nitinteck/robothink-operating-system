@@ -11,6 +11,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 4. [Google Sheet assignment readback](04-sheet-assignment-readback.md) — Read the 25 assignments as originally entered and the outstanding decisions at that point.
 5. [Final execution assignments and revised executive architecture](05-final-execution-assignments.md) — Read the user's corrections, the updated diagrams and the consolidated current register.
 
+6. [How work physically moves through the room](06-craft-trigger-input-output.md) — Understand the trigger, input and output for each craft, harness adapters and the first integration tests.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
