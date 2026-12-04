@@ -23,6 +23,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 9. [Execution rule — Do not use ChatGPT Work](09-no-chatgpt-work.md) — Record the user's explicit exclusion of Work and its implications for harness selection.
 
+10. [Ordinary ChatGPT — separate the trigger from the work](10-chatgpt-browser-dispatch.md) — Record the browser dispatch proposal, direct result submission, execution-state model and validation boundaries.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
