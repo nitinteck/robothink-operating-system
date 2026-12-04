@@ -25,6 +25,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 10. [Ordinary ChatGPT — separate the trigger from the work](10-chatgpt-browser-dispatch.md) — Record the browser dispatch proposal, direct result submission, execution-state model and validation boundaries.
 
+11. [Decision — Antigravity as the ordinary ChatGPT browser dispatcher](11-antigravity-browser-dispatch-decision.md) — Record the user's selected launch route and the remaining end-to-end test.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
