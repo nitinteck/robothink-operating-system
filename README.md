@@ -29,6 +29,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 12. [Clarification — ChatGPT.com in the browser is the craft harness](12-browser-harness-clarification.md) — Separate the coordinator harness, launch capability and specialist harness.
 
+13. [Final unique list of harnesses](13-unique-harness-register.md) — Consolidated seven-harness register with models, tools and trigger mechanisms.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
