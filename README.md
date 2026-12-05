@@ -45,6 +45,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 20. [Instinct — no MCP infrastructure](20-instinct-no-mcp.md) — Record direct product confirmation and investigate an existing Hermes communication bridge instead of custom MCP.
 
+21. [Instinct native connectors — avoid a Hermes dependency](21-instinct-native-connectors.md) — Connector inventory, native Slack integration candidate and low-complexity alternatives.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
