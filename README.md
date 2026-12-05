@@ -37,6 +37,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 16. [Room Gateway — Physical runtime and deployment boundary](16-room-gateway-runtime.md) — Establish where the gateway and execution environments run before designing infrastructure and data models.
 
+17. [Complexity checkpoint — Existing systems before new infrastructure](17-complexity-checkpoint.md) — Reconsider whether the gateway is necessary; recommend a ClickUp-first design and defer custom infrastructure until an observed limitation warrants it.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
