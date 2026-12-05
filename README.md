@@ -41,6 +41,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 18. [ClickUp-centred implementation](18-clickup-centred-implementation.md) — Investigate native MCP, workboard conventions, automations and Antigravity scheduling before building infrastructure.
 
+19. [Instinct and Muse — connector and trigger investigation](19-instinct-muse-integration.md) — Investigate existing connectors, custom integrations, messaging and Muse email/scheduled triggers, with explicit validation gaps.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
