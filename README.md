@@ -6,6 +6,10 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 **Do not use ChatGPT Work.** The user's ChatGPT.com assignments refer to ordinary Chat, not Work. Earlier proposals involving Work are historical and superseded by [chapter 09](09-no-chatgpt-work.md).
 
+## Current consolidated blueprint
+
+**Start here:** [End-to-end Customer Acquisition Operating System and implementation blueprint](26-end-to-end-blueprint.md). This supersedes earlier implementation proposals where they conflict with the latest ClickUp-centred, Hetzner-first, Secure MCP Tunnel design. Historical chapters remain intact. Instinct is deferred; ChatGPT Work is excluded.
+
 ## Read in this order
 
 1. [Customer Acquisition Room](01-customer-acquisition-room.md) — Understand the room, the common workboard, the crafts, models and harnesses.
@@ -54,6 +58,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 24. [Runtime candidate — existing Hetzner VPS](24-hetzner-runtime.md) — Evaluate existing Linux infrastructure before buying a dedicated workstation.
 
 25. [Secure MCP Tunnel — direct access from Nitin's ChatGPT to Hetzner](25-secure-mcp-tunnel.md) — Adopt the user's existing tunnel pattern as a separate private execution access path; includes Linux installation and acceptance plan.
+
+26. [End-to-end Customer Acquisition Operating System and implementation blueprint](26-end-to-end-blueprint.md) — Full consolidated architecture, 25 crafts, seven harnesses, communication, campaign example and granular implementation backlog.
 
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
