@@ -31,6 +31,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 13. [Final unique list of harnesses](13-unique-harness-register.md) — Consolidated seven-harness register with models, tools and trigger mechanisms.
 
+14. [Model, harness and inter-harness communication](14-harness-communication.md) — Separate inference from dispatch and result exchange; propose a common room interface and communication primitives.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
