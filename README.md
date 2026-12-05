@@ -53,6 +53,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 24. [Runtime candidate — existing Hetzner VPS](24-hetzner-runtime.md) — Evaluate existing Linux infrastructure before buying a dedicated workstation.
 
+25. [Secure MCP Tunnel — direct access from Nitin's ChatGPT to Hetzner](25-secure-mcp-tunnel.md) — Adopt the user's existing tunnel pattern as a separate private execution access path; includes Linux installation and acceptance plan.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
