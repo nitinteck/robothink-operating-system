@@ -35,6 +35,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 15. [Room Communication Contract — Investigation 1](15-room-communication-contract.md) — Define work, execution, authority and the common interface; includes executable synthetic checks and their results.
 
+16. [Room Gateway — Physical runtime and deployment boundary](16-room-gateway-runtime.md) — Establish where the gateway and execution environments run before designing infrastructure and data models.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
