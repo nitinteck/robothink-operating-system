@@ -51,6 +51,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 23. [Physical execution environment — one dedicated workstation](23-physical-execution-environment.md) — Defer Instinct, compare runtime placement and recommend a single Mac with ClickUp as the persistent centre.
 
+24. [Runtime candidate — existing Hetzner VPS](24-hetzner-runtime.md) — Evaluate existing Linux infrastructure before buying a dedicated workstation.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
