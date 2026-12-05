@@ -47,6 +47,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 21. [Instinct native connectors — avoid a Hermes dependency](21-instinct-native-connectors.md) — Connector inventory, native Slack integration candidate and low-complexity alternatives.
 
+22. [Muse — native connectors and direct ClickUp integration](22-muse-native-connectors.md) — Inventory native business integrations, direct custom connector candidate and independent triggering options.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
