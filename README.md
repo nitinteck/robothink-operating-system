@@ -49,6 +49,8 @@ This is a reading sequence, not an enterprise specification. It preserves the th
 
 22. [Muse — native connectors and direct ClickUp integration](22-muse-native-connectors.md) — Inventory native business integrations, direct custom connector candidate and independent triggering options.
 
+23. [Physical execution environment — one dedicated workstation](23-physical-execution-environment.md) — Defer Instinct, compare runtime placement and recommend a single Mac with ClickUp as the persistent centre.
+
 [Original three turns, unchanged](original-turns.md) · [Original first-turn share link](https://chatgpt.com/s/t_6b1235c39cf88191a5aa2d980c142dfb) · [Model and harness assignment sheet](https://docs.google.com/spreadsheets/d/1x7zHvwzMra4_QY6l713mgcxnve9J_zY87mx61pJk5rw/edit)
 
 Interactive workboards, checklists and scenario selectors are represented as static examples. The supplied image-reference links are retained as links; their availability is not guaranteed. No original third-party imagery was downloaded or replaced.
