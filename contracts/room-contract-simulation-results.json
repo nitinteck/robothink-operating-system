@@ -1,0 +1,139 @@
+{
+  "total": 22,
+  "passed": 22,
+  "results": [
+    {
+      "name": "Duplicate webhook returns existing attempt",
+      "pass": true,
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "Distinct event cannot claim active work",
+      "pass": true,
+      "observed": "NOT_CLAIMABLE",
+      "expected": "NOT_CLAIMABLE"
+    },
+    {
+      "name": "Wrong worker cannot retrieve inputs",
+      "pass": true,
+      "observed": "FORBIDDEN",
+      "expected": "FORBIDDEN"
+    },
+    {
+      "name": "Dependent work cannot start before acceptance",
+      "pass": true,
+      "observed": "DEPENDENCY_NOT_ACCEPTED",
+      "expected": "DEPENDENCY_NOT_ACCEPTED"
+    },
+    {
+      "name": "Missing information blocks work",
+      "pass": true,
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "Blocked work cannot be dispatched without answer",
+      "pass": true,
+      "observed": "INPUT_REQUIRED",
+      "expected": "INPUT_REQUIRED"
+    },
+    {
+      "name": "Unauthorised actor cannot resolve question",
+      "pass": true,
+      "observed": "FORBIDDEN",
+      "expected": "FORBIDDEN"
+    },
+    {
+      "name": "Authorised answer creates a new revision",
+      "pass": true,
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "Late output from previous attempt rejected",
+      "pass": true,
+      "observed": "STALE_EXECUTION",
+      "expected": "STALE_EXECUTION"
+    },
+    {
+      "name": "Research submission is not acceptance",
+      "pass": true,
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "Maker cannot approve its own result",
+      "pass": true,
+      "observed": "FORBIDDEN_REVIEW",
+      "expected": "FORBIDDEN_REVIEW"
+    },
+    {
+      "name": "Independent rejection creates correction revision",
+      "pass": true,
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "Stale verification rejected",
+      "pass": true,
+      "observed": "STALE_RESULT",
+      "expected": "STALE_RESULT"
+    },
+    {
+      "name": "Accepted output unlocks another harness",
+      "pass": true,
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "Second harness receives exact accepted revision",
+      "pass": true,
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "Accepted creative does not authorise publishing",
+      "pass": true,
+      "observed": "APPROVAL_REQUIRED",
+      "expected": "APPROVAL_REQUIRED"
+    },
+    {
+      "name": "Non-human cannot issue approval",
+      "pass": true,
+      "observed": "FORBIDDEN",
+      "expected": "FORBIDDEN"
+    },
+    {
+      "name": "Approval cannot be used for a higher budget",
+      "pass": true,
+      "observed": "APPROVAL_REQUIRED",
+      "expected": "APPROVAL_REQUIRED"
+    },
+    {
+      "name": "Exact approved action can be initiated",
+      "pass": true,
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "Consumed approval cannot be used twice",
+      "pass": true,
+      "observed": "APPROVAL_REQUIRED",
+      "expected": "APPROVAL_REQUIRED"
+    },
+    {
+      "name": "Unknown external outcome goes to reconciliation",
+      "pass": true,
+      "observed": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "name": "Uncertain publication cannot be blindly retried",
+      "pass": true,
+      "observed": "NOT_CLAIMABLE",
+      "expected": "NOT_CLAIMABLE"
+    }
+  ],
+  "scope": "Single-process synthetic reference model. No real harness, provider, network, persistence, concurrency or external action."
+}
